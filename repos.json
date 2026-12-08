@@ -1,5 +1,39 @@
 [
   {
+    "name": "torii",
+    "description": "Torii is a private outbox aggregator relay with build in inbound and outbound Tor support.",
+    "html_url": "https://github.com/Letdown2491/torii",
+    "language": "Rust",
+    "languages": [
+      "Rust",
+      "JavaScript",
+      "CSS",
+      "HTML",
+      "Shell",
+      "Dockerfile"
+    ],
+    "screenshot": null,
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "open_issues_count": 77,
+    "topics": [
+      "nostr",
+      "nostr-relay",
+      "privacy",
+      "relay",
+      "self-",
+      "tor"
+    ],
+    "updated_at": "2026-12-08T11:19:26Z",
+    "pushed_at": "2026-12-08T10:33:05Z",
+    "created_at": "2026-07-03T23:57:53Z",
+    "homepage": "",
+    "license": "MIT License",
+    "archived": false,
+    "watchers_count": 1,
+    "fork": false
+  },
+  {
     "name": "zapstore",
     "description": "The social permissionless app store",
     "html_url": "https://github.com/Letdown2491/zapstore",
@@ -169,7 +203,7 @@
     "screenshot": "https://raw.githubusercontent.com/letdown2491/kumaUI/main/docs/kumaUI.webp",
     "stargazers_count": 7,
     "forks_count": 0,
-    "open_issues_count": 32,
+    "open_issues_count": 34,
     "topics": [
       "desktop-shell",
       "gpui",
@@ -284,7 +318,7 @@
       "noctalia"
     ],
     "updated_at": "2026-12-03T04:34:47Z",
-    "pushed_at": "2026-12-04T21:38:00Z",
+    "pushed_at": "2026-12-08T10:50:16Z",
     "created_at": "2026-08-08T21:39:04Z",
     "homepage": "",
     "license": "MIT License",
@@ -627,7 +661,7 @@
     "open_issues_count": 0,
     "topics": [],
     "updated_at": "2026-11-12T15:41:39Z",
-    "pushed_at": "2026-12-07T23:37:47Z",
+    "pushed_at": "2026-12-08T09:57:01Z",
     "created_at": "2025-10-25T08:45:02Z",
     "homepage": null,
     "license": "MIT License",
@@ -1107,39 +1141,6 @@
     "archived": false,
     "watchers_count": 0,
     "fork": true
-  },
-  {
-    "name": "torii",
-    "description": "Torii is a private outbox aggregator relay with build in inbound and outbound Tor support.",
-    "html_url": "https://github.com/Letdown2491/torii",
-    "language": "Go",
-    "languages": [
-      "Go",
-      "HTML",
-      "Rust",
-      "Shell",
-      "Dockerfile"
-    ],
-    "screenshot": null,
-    "stargazers_count": 1,
-    "forks_count": 0,
-    "open_issues_count": 27,
-    "topics": [
-      "nostr",
-      "nostr-relay",
-      "privacy",
-      "relay",
-      "self-",
-      "tor"
-    ],
-    "updated_at": "2026-07-10T16:23:06Z",
-    "pushed_at": "2026-12-08T09:44:36Z",
-    "created_at": "2026-07-03T23:57:53Z",
-    "homepage": "",
-    "license": "MIT License",
-    "archived": false,
-    "watchers_count": 1,
-    "fork": false
   },
   {
     "name": "haven-kit-startos",
