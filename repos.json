@@ -1,5 +1,87 @@
 [
   {
+    "name": "nebula-gtk",
+    "description": "A GUI frontend for Void Linux's XBPS software tooling.",
+    "html_url": "https://github.com/Letdown2491/nebula-gtk",
+    "language": "Rust",
+    "languages": [
+      "Rust",
+      "CSS",
+      "Shell"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/letdown2491/nebula-gtk/main/assets/screenshots/1-discover.png",
+    "stargazers_count": 45,
+    "forks_count": 3,
+    "open_issues_count": 8,
+    "topics": [],
+    "updated_at": "2026-12-15T03:22:28Z",
+    "pushed_at": "2025-11-12T21:33:47Z",
+    "created_at": "2025-10-31T20:13:36Z",
+    "homepage": null,
+    "license": "MIT License",
+    "archived": false,
+    "watchers_count": 45,
+    "fork": false
+  },
+  {
+    "name": "gertie",
+    "description": "A native Linux desktop agent harness written in Rust and GPUI.",
+    "html_url": "https://github.com/Letdown2491/gertie",
+    "language": "Rust",
+    "languages": [
+      "Rust",
+      "Shell",
+      "Dockerfile"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/letdown2491/gertie/main/assets/gertie-chat.png",
+    "stargazers_count": 2,
+    "forks_count": 1,
+    "open_issues_count": 22,
+    "topics": [
+      "ai-agent",
+      "ai-agents",
+      "ai-coding",
+      "gpui",
+      "gpui-kit",
+      "llm-agent",
+      "llm-agents",
+      "llms",
+      "rust",
+      "rust-lang"
+    ],
+    "updated_at": "2026-12-15T00:02:18Z",
+    "pushed_at": "2026-12-06T22:35:59Z",
+    "created_at": "2026-10-24T22:59:29Z",
+    "homepage": "",
+    "license": "MIT License",
+    "archived": false,
+    "watchers_count": 2,
+    "fork": false
+  },
+  {
+    "name": "satori-desktop",
+    "description": "A native Nostr desktop client build in Rust and GPUI.",
+    "html_url": "https://github.com/Letdown2491/satori-desktop",
+    "language": "Rust",
+    "languages": [
+      "Rust",
+      "Shell"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/letdown2491/satori-desktop/main/docs/screenshots/satori-timeline.png",
+    "stargazers_count": 4,
+    "forks_count": 1,
+    "open_issues_count": 28,
+    "topics": [],
+    "updated_at": "2026-12-15T00:01:27Z",
+    "pushed_at": "2026-12-13T02:25:10Z",
+    "created_at": "2026-11-02T03:31:50Z",
+    "homepage": null,
+    "license": "MIT License",
+    "archived": false,
+    "watchers_count": 4,
+    "fork": false
+  },
+  {
     "name": "kumaOS",
     "description": "A declarative, atomic, and immutable distro based on Fedora bootc using Niri and a custom shell, kumaUI, by default.",
     "html_url": "https://github.com/Letdown2491/kumaOS",
@@ -13,9 +95,9 @@
       "CSS"
     ],
     "screenshot": "https://raw.githubusercontent.com/letdown2491/kumaOS/main/docs/screenshots/desktop.webp",
-    "stargazers_count": 14,
+    "stargazers_count": 15,
     "forks_count": 1,
-    "open_issues_count": 13,
+    "open_issues_count": 9,
     "topics": [
       "atomic-updates",
       "bootc",
@@ -27,13 +109,13 @@
       "niri",
       "noctalia"
     ],
-    "updated_at": "2026-12-14T01:41:14Z",
-    "pushed_at": "2026-12-14T08:48:09Z",
+    "updated_at": "2026-12-14T11:44:55Z",
+    "pushed_at": "2026-12-14T23:44:47Z",
     "created_at": "2026-08-08T21:39:04Z",
     "homepage": "",
     "license": "MIT License",
     "archived": false,
-    "watchers_count": 14,
+    "watchers_count": 15,
     "fork": false
   },
   {
@@ -75,7 +157,7 @@
     "screenshot": "https://raw.githubusercontent.com/letdown2491/kumaUI/main/docs/kumaUI.webp",
     "stargazers_count": 9,
     "forks_count": 0,
-    "open_issues_count": 6,
+    "open_issues_count": 7,
     "topics": [
       "desktop-shell",
       "gpui",
@@ -273,30 +355,6 @@
     "license": "MIT License",
     "archived": false,
     "watchers_count": 19,
-    "fork": false
-  },
-  {
-    "name": "nebula-gtk",
-    "description": "A GUI frontend for Void Linux's XBPS software tooling.",
-    "html_url": "https://github.com/Letdown2491/nebula-gtk",
-    "language": "Rust",
-    "languages": [
-      "Rust",
-      "CSS",
-      "Shell"
-    ],
-    "screenshot": "https://raw.githubusercontent.com/letdown2491/nebula-gtk/main/assets/screenshots/1-discover.png",
-    "stargazers_count": 44,
-    "forks_count": 3,
-    "open_issues_count": 8,
-    "topics": [],
-    "updated_at": "2026-12-10T17:42:49Z",
-    "pushed_at": "2025-11-12T21:33:47Z",
-    "created_at": "2025-10-31T20:13:36Z",
-    "homepage": null,
-    "license": "MIT License",
-    "archived": false,
-    "watchers_count": 44,
     "fork": false
   },
   {
@@ -532,64 +590,6 @@
     "fork": false
   },
   {
-    "name": "satori-desktop",
-    "description": "A native Nostr desktop client build in Rust and GPUI.",
-    "html_url": "https://github.com/Letdown2491/satori-desktop",
-    "language": "Rust",
-    "languages": [
-      "Rust",
-      "Shell"
-    ],
-    "screenshot": "https://raw.githubusercontent.com/letdown2491/satori-desktop/main/docs/screenshots/satori-timeline.png",
-    "stargazers_count": 3,
-    "forks_count": 1,
-    "open_issues_count": 28,
-    "topics": [],
-    "updated_at": "2026-11-28T09:52:57Z",
-    "pushed_at": "2026-12-13T02:25:10Z",
-    "created_at": "2026-11-02T03:31:50Z",
-    "homepage": null,
-    "license": "MIT License",
-    "archived": false,
-    "watchers_count": 3,
-    "fork": false
-  },
-  {
-    "name": "gertie",
-    "description": "A native Linux desktop agent harness written in Rust and GPUI.",
-    "html_url": "https://github.com/Letdown2491/gertie",
-    "language": "Rust",
-    "languages": [
-      "Rust",
-      "Shell",
-      "Dockerfile"
-    ],
-    "screenshot": "https://raw.githubusercontent.com/letdown2491/gertie/main/assets/gertie-chat.png",
-    "stargazers_count": 1,
-    "forks_count": 1,
-    "open_issues_count": 22,
-    "topics": [
-      "ai-agent",
-      "ai-agents",
-      "ai-coding",
-      "gpui",
-      "gpui-kit",
-      "llm-agent",
-      "llm-agents",
-      "llms",
-      "rust",
-      "rust-lang"
-    ],
-    "updated_at": "2026-11-28T08:40:22Z",
-    "pushed_at": "2026-12-06T22:35:59Z",
-    "created_at": "2026-10-24T22:59:29Z",
-    "homepage": "",
-    "license": "MIT License",
-    "archived": false,
-    "watchers_count": 1,
-    "fork": false
-  },
-  {
     "name": "riddim",
     "description": "A Spotify client writte in Rust and GPUI",
     "html_url": "https://github.com/Letdown2491/riddim",
@@ -810,7 +810,7 @@
     "open_issues_count": 0,
     "topics": [],
     "updated_at": "2026-11-12T15:41:39Z",
-    "pushed_at": "2026-12-13T20:57:22Z",
+    "pushed_at": "2026-12-14T09:24:47Z",
     "created_at": "2025-10-25T08:45:02Z",
     "homepage": null,
     "license": "MIT License",
