@@ -1,5 +1,42 @@
 [
   {
+    "name": "signet",
+    "description": "Signet is a self-hosted NIP-46 compliant remote signer for Nostr. This project is an extensive rewrite of nsecbunkerd. Companion app for Android available.",
+    "html_url": "https://github.com/Letdown2491/signet",
+    "language": "TypeScript",
+    "languages": [
+      "TypeScript",
+      "Kotlin",
+      "CSS",
+      "JavaScript",
+      "Dockerfile",
+      "Shell",
+      "HTML",
+      "Just"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/letdown2491/signet/main/signet.png",
+    "stargazers_count": 30,
+    "forks_count": 9,
+    "open_issues_count": 8,
+    "topics": [
+      "bunker",
+      "nip46",
+      "nostr",
+      "nsec",
+      "oauth",
+      "remote-signer",
+      "signer"
+    ],
+    "updated_at": "2026-12-18T22:52:21Z",
+    "pushed_at": "2026-06-29T04:24:22Z",
+    "created_at": "2025-10-24T18:49:26Z",
+    "homepage": "",
+    "license": "MIT License",
+    "archived": false,
+    "watchers_count": 30,
+    "fork": false
+  },
+  {
     "name": "runkit",
     "description": "Graphical manager for runit services.",
     "html_url": "https://github.com/Letdown2491/runkit",
@@ -867,7 +904,7 @@
     "open_issues_count": 0,
     "topics": [],
     "updated_at": "2026-11-12T15:41:39Z",
-    "pushed_at": "2026-12-18T14:42:10Z",
+    "pushed_at": "2026-12-18T19:30:25Z",
     "created_at": "2025-10-25T08:45:02Z",
     "homepage": null,
     "license": "MIT License",
@@ -1026,43 +1063,6 @@
     "license": "MIT License",
     "archived": false,
     "watchers_count": 13,
-    "fork": false
-  },
-  {
-    "name": "signet",
-    "description": "Signet is a self-hosted NIP-46 compliant remote signer for Nostr. This project is an extensive rewrite of nsecbunkerd. Companion app for Android available.",
-    "html_url": "https://github.com/Letdown2491/signet",
-    "language": "TypeScript",
-    "languages": [
-      "TypeScript",
-      "Kotlin",
-      "CSS",
-      "JavaScript",
-      "Dockerfile",
-      "Shell",
-      "HTML",
-      "Just"
-    ],
-    "screenshot": "https://raw.githubusercontent.com/letdown2491/signet/main/signet.png",
-    "stargazers_count": 29,
-    "forks_count": 9,
-    "open_issues_count": 8,
-    "topics": [
-      "bunker",
-      "nip46",
-      "nostr",
-      "nsec",
-      "oauth",
-      "remote-signer",
-      "signer"
-    ],
-    "updated_at": "2026-10-10T20:17:12Z",
-    "pushed_at": "2026-06-29T04:24:22Z",
-    "created_at": "2025-10-24T18:49:26Z",
-    "homepage": "",
-    "license": "MIT License",
-    "archived": false,
-    "watchers_count": 29,
     "fork": false
   },
   {
