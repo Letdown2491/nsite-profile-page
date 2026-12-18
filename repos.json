@@ -1,5 +1,42 @@
 [
   {
+    "name": "kumaOS",
+    "description": "A declarative, atomic, and immutable distro based on Fedora bootc using Niri and a custom shell, kumaUI, by default.",
+    "html_url": "https://github.com/Letdown2491/kumaOS",
+    "language": "Rust",
+    "languages": [
+      "Rust",
+      "Shell",
+      "HTML",
+      "Dockerfile",
+      "Python",
+      "CSS"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/letdown2491/kumaOS/main/docs/screenshots/desktop.webp",
+    "stargazers_count": 16,
+    "forks_count": 1,
+    "open_issues_count": 6,
+    "topics": [
+      "atomic-updates",
+      "bootc",
+      "declarative",
+      "distro",
+      "fedora",
+      "immutable",
+      "linux",
+      "niri",
+      "noctalia"
+    ],
+    "updated_at": "2026-12-17T23:22:10Z",
+    "pushed_at": "2026-12-15T21:49:50Z",
+    "created_at": "2026-08-08T21:39:04Z",
+    "homepage": "",
+    "license": "MIT License",
+    "archived": false,
+    "watchers_count": 16,
+    "fork": false
+  },
+  {
     "name": "noscat-desktop",
     "description": "Desktop client for noscat, available on Linux (MacOS and Windows clients soon)",
     "html_url": "https://github.com/Letdown2491/noscat-desktop",
@@ -271,7 +308,7 @@
     "screenshot": "https://raw.githubusercontent.com/letdown2491/gertie/main/assets/gertie-chat.png",
     "stargazers_count": 2,
     "forks_count": 1,
-    "open_issues_count": 22,
+    "open_issues_count": 17,
     "topics": [
       "ai-agent",
       "ai-agents",
@@ -285,7 +322,7 @@
       "rust-lang"
     ],
     "updated_at": "2026-12-15T00:02:18Z",
-    "pushed_at": "2026-12-06T22:35:59Z",
+    "pushed_at": "2026-12-18T01:02:39Z",
     "created_at": "2026-10-24T22:59:29Z",
     "homepage": "",
     "license": "MIT License",
@@ -314,43 +351,6 @@
     "license": "MIT License",
     "archived": false,
     "watchers_count": 4,
-    "fork": false
-  },
-  {
-    "name": "kumaOS",
-    "description": "A declarative, atomic, and immutable distro based on Fedora bootc using Niri and a custom shell, kumaUI, by default.",
-    "html_url": "https://github.com/Letdown2491/kumaOS",
-    "language": "Rust",
-    "languages": [
-      "Rust",
-      "Shell",
-      "HTML",
-      "Dockerfile",
-      "Python",
-      "CSS"
-    ],
-    "screenshot": "https://raw.githubusercontent.com/letdown2491/kumaOS/main/docs/screenshots/desktop.webp",
-    "stargazers_count": 15,
-    "forks_count": 1,
-    "open_issues_count": 6,
-    "topics": [
-      "atomic-updates",
-      "bootc",
-      "declarative",
-      "distro",
-      "fedora",
-      "immutable",
-      "linux",
-      "niri",
-      "noctalia"
-    ],
-    "updated_at": "2026-12-14T11:44:55Z",
-    "pushed_at": "2026-12-15T21:49:50Z",
-    "created_at": "2026-08-08T21:39:04Z",
-    "homepage": "",
-    "license": "MIT License",
-    "archived": false,
-    "watchers_count": 15,
     "fork": false
   },
   {
@@ -836,7 +836,7 @@
     "open_issues_count": 0,
     "topics": [],
     "updated_at": "2026-11-12T15:41:39Z",
-    "pushed_at": "2026-12-17T17:05:20Z",
+    "pushed_at": "2026-12-17T21:49:01Z",
     "created_at": "2025-10-25T08:45:02Z",
     "homepage": null,
     "license": "MIT License",
