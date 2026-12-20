@@ -1,5 +1,42 @@
 [
   {
+    "name": "kumaOS",
+    "description": "A declarative, atomic, and immutable distro based on Fedora bootc using Niri and a custom shell, kumaUI, by default.",
+    "html_url": "https://github.com/Letdown2491/kumaOS",
+    "language": "Rust",
+    "languages": [
+      "Rust",
+      "Shell",
+      "HTML",
+      "Dockerfile",
+      "Python",
+      "CSS"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/letdown2491/kumaOS/main/docs/screenshots/desktop.webp",
+    "stargazers_count": 17,
+    "forks_count": 1,
+    "open_issues_count": 8,
+    "topics": [
+      "atomic-updates",
+      "bootc",
+      "declarative",
+      "distro",
+      "fedora",
+      "immutable",
+      "linux",
+      "niri",
+      "noctalia"
+    ],
+    "updated_at": "2026-12-20T08:31:27Z",
+    "pushed_at": "2026-12-20T10:32:41Z",
+    "created_at": "2026-08-08T21:39:04Z",
+    "homepage": "",
+    "license": "MIT License",
+    "archived": false,
+    "watchers_count": 17,
+    "fork": false
+  },
+  {
     "name": "nebula-gtk",
     "description": "A GUI frontend for Void Linux's XBPS software tooling.",
     "html_url": "https://github.com/Letdown2491/nebula-gtk",
@@ -121,43 +158,6 @@
     "license": "MIT License",
     "archived": false,
     "watchers_count": 42,
-    "fork": false
-  },
-  {
-    "name": "kumaOS",
-    "description": "A declarative, atomic, and immutable distro based on Fedora bootc using Niri and a custom shell, kumaUI, by default.",
-    "html_url": "https://github.com/Letdown2491/kumaOS",
-    "language": "Rust",
-    "languages": [
-      "Rust",
-      "Shell",
-      "HTML",
-      "Dockerfile",
-      "Python",
-      "CSS"
-    ],
-    "screenshot": "https://raw.githubusercontent.com/letdown2491/kumaOS/main/docs/screenshots/desktop.webp",
-    "stargazers_count": 16,
-    "forks_count": 1,
-    "open_issues_count": 5,
-    "topics": [
-      "atomic-updates",
-      "bootc",
-      "declarative",
-      "distro",
-      "fedora",
-      "immutable",
-      "linux",
-      "niri",
-      "noctalia"
-    ],
-    "updated_at": "2026-12-17T23:22:10Z",
-    "pushed_at": "2026-12-15T21:49:50Z",
-    "created_at": "2026-08-08T21:39:04Z",
-    "homepage": "",
-    "license": "MIT License",
-    "archived": false,
-    "watchers_count": 16,
     "fork": false
   },
   {
@@ -904,7 +904,7 @@
     "open_issues_count": 0,
     "topics": [],
     "updated_at": "2026-11-12T15:41:39Z",
-    "pushed_at": "2026-12-20T01:41:44Z",
+    "pushed_at": "2026-12-20T07:38:30Z",
     "created_at": "2025-10-25T08:45:02Z",
     "homepage": null,
     "license": "MIT License",
