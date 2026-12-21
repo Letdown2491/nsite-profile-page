@@ -1,5 +1,30 @@
 [
   {
+    "name": "noscat-relay",
+    "description": null,
+    "html_url": "https://github.com/Letdown2491/noscat-relay",
+    "language": "Rust",
+    "languages": [
+      "Rust",
+      "HTML",
+      "Go",
+      "Dockerfile"
+    ],
+    "screenshot": null,
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "topics": [],
+    "updated_at": "2026-12-21T14:16:22Z",
+    "pushed_at": "2026-12-21T16:12:34Z",
+    "created_at": "2026-11-25T07:23:59Z",
+    "homepage": null,
+    "license": "MIT License",
+    "archived": false,
+    "watchers_count": 0,
+    "fork": false
+  },
+  {
     "name": "noscat",
     "description": "Like Tailscale but without central servers, accounts, or root. Create a private mesh for your devices and allow them to chat, send/receive files and clipboard contents, access remote terminals without SSH, access a device's services remotely and more. Uses Nostr for identity, FIPS for the mesh, and Marmot for group management.",
     "html_url": "https://github.com/Letdown2491/noscat",
@@ -7,8 +32,8 @@
     "languages": [
       "Rust",
       "Kotlin",
-      "HTML",
       "Shell",
+      "HTML",
       "Roff",
       "CSS",
       "Python",
@@ -41,7 +66,7 @@
       "white-noise"
     ],
     "updated_at": "2026-12-20T23:46:43Z",
-    "pushed_at": "2026-12-05T22:16:12Z",
+    "pushed_at": "2026-12-21T16:13:10Z",
     "created_at": "2026-11-22T06:38:02Z",
     "homepage": "",
     "license": "MIT License",
@@ -237,7 +262,7 @@
       "tailscale-alternative"
     ],
     "updated_at": "2026-12-17T13:52:21Z",
-    "pushed_at": "2026-12-05T22:34:46Z",
+    "pushed_at": "2026-12-21T15:46:37Z",
     "created_at": "2026-11-23T15:26:40Z",
     "homepage": "",
     "license": "MIT License",
@@ -270,7 +295,7 @@
       "tailscale-alternative"
     ],
     "updated_at": "2026-12-17T13:52:08Z",
-    "pushed_at": "2026-12-05T22:35:07Z",
+    "pushed_at": "2026-12-21T13:16:21Z",
     "created_at": "2026-11-23T09:22:49Z",
     "homepage": "",
     "license": "MIT License",
@@ -710,30 +735,6 @@
     "fork": false
   },
   {
-    "name": "noscat-relay",
-    "description": null,
-    "html_url": "https://github.com/Letdown2491/noscat-relay",
-    "language": "Go",
-    "languages": [
-      "Go",
-      "HTML",
-      "Dockerfile"
-    ],
-    "screenshot": null,
-    "stargazers_count": 0,
-    "forks_count": 0,
-    "open_issues_count": 0,
-    "topics": [],
-    "updated_at": "2026-11-25T07:26:05Z",
-    "pushed_at": "2026-11-29T11:41:06Z",
-    "created_at": "2026-11-25T07:23:59Z",
-    "homepage": null,
-    "license": "MIT License",
-    "archived": false,
-    "watchers_count": 0,
-    "fork": false
-  },
-  {
     "name": "scoop-bucket",
     "description": "Scoop bucket for noscat: like netcat, but over a Nostr-native mesh",
     "html_url": "https://github.com/Letdown2491/scoop-bucket",
@@ -905,7 +906,7 @@
     "open_issues_count": 0,
     "topics": [],
     "updated_at": "2026-11-12T15:41:39Z",
-    "pushed_at": "2026-12-21T04:06:17Z",
+    "pushed_at": "2026-12-21T12:36:56Z",
     "created_at": "2025-10-25T08:45:02Z",
     "homepage": null,
     "license": "MIT License",
