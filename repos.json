@@ -1,5 +1,99 @@
 [
   {
+    "name": "kumaUI",
+    "description": "A minimalist desktop shell for Niri or Sway, used in KumaOS written in Rust and using the GPUI framework.",
+    "html_url": "https://github.com/Letdown2491/kumaUI",
+    "language": "Rust",
+    "languages": [
+      "Rust",
+      "Shell",
+      "Python",
+      "Dockerfile"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/letdown2491/kumaUI/main/docs/kumaUI.webp",
+    "stargazers_count": 13,
+    "forks_count": 0,
+    "open_issues_count": 4,
+    "topics": [
+      "desktop-shell",
+      "gpui",
+      "niri",
+      "rust",
+      "swaywm",
+      "wayland"
+    ],
+    "updated_at": "2026-12-30T14:27:35Z",
+    "pushed_at": "2026-12-22T03:21:44Z",
+    "created_at": "2026-10-02T07:11:51Z",
+    "homepage": "",
+    "license": "MIT License",
+    "archived": false,
+    "watchers_count": 13,
+    "fork": false
+  },
+  {
+    "name": "hanami",
+    "description": null,
+    "html_url": "https://github.com/Letdown2491/hanami",
+    "language": "Go",
+    "languages": [
+      "Go",
+      "JavaScript",
+      "Dockerfile",
+      "Shell"
+    ],
+    "screenshot": null,
+    "stargazers_count": 13,
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "topics": [],
+    "updated_at": "2026-12-30T10:19:02Z",
+    "pushed_at": "2026-12-23T23:16:34Z",
+    "created_at": "2026-07-13T03:10:08Z",
+    "homepage": null,
+    "license": "MIT License",
+    "archived": false,
+    "watchers_count": 13,
+    "fork": false
+  },
+  {
+    "name": "signet",
+    "description": "Signet is a self-hosted NIP-46 compliant remote signer for Nostr. This project is an extensive rewrite of nsecbunkerd. Companion app for Android available.",
+    "html_url": "https://github.com/Letdown2491/signet",
+    "language": "TypeScript",
+    "languages": [
+      "TypeScript",
+      "Kotlin",
+      "CSS",
+      "JavaScript",
+      "Dockerfile",
+      "Shell",
+      "HTML",
+      "Just"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/letdown2491/signet/main/signet.png",
+    "stargazers_count": 31,
+    "forks_count": 9,
+    "open_issues_count": 8,
+    "topics": [
+      "bunker",
+      "nip46",
+      "nostr",
+      "nsec",
+      "oauth",
+      "remote-signer",
+      "signer"
+    ],
+    "updated_at": "2026-12-30T10:10:31Z",
+    "pushed_at": "2026-06-29T04:24:22Z",
+    "created_at": "2025-10-24T18:49:26Z",
+    "homepage": "",
+    "license": "MIT License",
+    "archived": false,
+    "watchers_count": 31,
+    "fork": false
+  },
+  {
     "name": "michi",
     "description": "A lightweight web browser written in Rust and GPUI using the Webkit engine with built in support for Firefox extensions.",
     "html_url": "https://github.com/Letdown2491/michi",
@@ -307,7 +401,7 @@
     "screenshot": null,
     "stargazers_count": 2,
     "forks_count": 0,
-    "open_issues_count": 30,
+    "open_issues_count": 31,
     "topics": [
       "nostr",
       "nostr-relay",
@@ -317,7 +411,7 @@
       "tor"
     ],
     "updated_at": "2026-12-23T08:14:32Z",
-    "pushed_at": "2026-12-23T09:44:32Z",
+    "pushed_at": "2026-12-30T09:44:24Z",
     "created_at": "2026-07-03T23:57:53Z",
     "homepage": "",
     "license": "MIT License",
@@ -388,38 +482,6 @@
     "fork": false
   },
   {
-    "name": "kumaUI",
-    "description": "A minimalist desktop shell for Niri or Sway, used in KumaOS written in Rust and using the GPUI framework.",
-    "html_url": "https://github.com/Letdown2491/kumaUI",
-    "language": "Rust",
-    "languages": [
-      "Rust",
-      "Shell",
-      "Python",
-      "Dockerfile"
-    ],
-    "screenshot": "https://raw.githubusercontent.com/letdown2491/kumaUI/main/docs/kumaUI.webp",
-    "stargazers_count": 12,
-    "forks_count": 0,
-    "open_issues_count": 4,
-    "topics": [
-      "desktop-shell",
-      "gpui",
-      "niri",
-      "rust",
-      "swaywm",
-      "wayland"
-    ],
-    "updated_at": "2026-12-20T16:28:04Z",
-    "pushed_at": "2026-12-22T03:21:44Z",
-    "created_at": "2026-10-02T07:11:51Z",
-    "homepage": "",
-    "license": "MIT License",
-    "archived": false,
-    "watchers_count": 12,
-    "fork": false
-  },
-  {
     "name": "nebula-gtk",
     "description": "A GUI frontend for Void Linux's XBPS software tooling.",
     "html_url": "https://github.com/Letdown2491/nebula-gtk",
@@ -441,43 +503,6 @@
     "license": "MIT License",
     "archived": false,
     "watchers_count": 47,
-    "fork": false
-  },
-  {
-    "name": "signet",
-    "description": "Signet is a self-hosted NIP-46 compliant remote signer for Nostr. This project is an extensive rewrite of nsecbunkerd. Companion app for Android available.",
-    "html_url": "https://github.com/Letdown2491/signet",
-    "language": "TypeScript",
-    "languages": [
-      "TypeScript",
-      "Kotlin",
-      "CSS",
-      "JavaScript",
-      "Dockerfile",
-      "Shell",
-      "HTML",
-      "Just"
-    ],
-    "screenshot": "https://raw.githubusercontent.com/letdown2491/signet/main/signet.png",
-    "stargazers_count": 30,
-    "forks_count": 9,
-    "open_issues_count": 8,
-    "topics": [
-      "bunker",
-      "nip46",
-      "nostr",
-      "nsec",
-      "oauth",
-      "remote-signer",
-      "signer"
-    ],
-    "updated_at": "2026-12-18T22:52:21Z",
-    "pushed_at": "2026-06-29T04:24:22Z",
-    "created_at": "2025-10-24T18:49:26Z",
-    "homepage": "",
-    "license": "MIT License",
-    "archived": false,
-    "watchers_count": 30,
     "fork": false
   },
   {
@@ -610,7 +635,7 @@
     "screenshot": "https://raw.githubusercontent.com/letdown2491/gertie/main/assets/gertie-chat.png",
     "stargazers_count": 2,
     "forks_count": 1,
-    "open_issues_count": 11,
+    "open_issues_count": 5,
     "topics": [
       "ai-agent",
       "ai-agents",
@@ -624,7 +649,7 @@
       "rust-lang"
     ],
     "updated_at": "2026-12-15T00:02:18Z",
-    "pushed_at": "2026-12-27T17:50:17Z",
+    "pushed_at": "2026-12-30T08:08:21Z",
     "created_at": "2026-10-24T22:59:29Z",
     "homepage": "",
     "license": "MIT License",
@@ -982,7 +1007,7 @@
     "open_issues_count": 0,
     "topics": [],
     "updated_at": "2026-11-12T15:41:39Z",
-    "pushed_at": "2026-12-30T00:07:15Z",
+    "pushed_at": "2026-12-30T07:38:35Z",
     "created_at": "2025-10-25T08:45:02Z",
     "homepage": null,
     "license": "MIT License",
@@ -1254,31 +1279,6 @@
     "license": "MIT License",
     "archived": false,
     "watchers_count": 1,
-    "fork": false
-  },
-  {
-    "name": "hanami",
-    "description": null,
-    "html_url": "https://github.com/Letdown2491/hanami",
-    "language": "Go",
-    "languages": [
-      "Go",
-      "JavaScript",
-      "Dockerfile",
-      "Shell"
-    ],
-    "screenshot": null,
-    "stargazers_count": 12,
-    "forks_count": 1,
-    "open_issues_count": 0,
-    "topics": [],
-    "updated_at": "2026-08-01T23:06:53Z",
-    "pushed_at": "2026-12-23T23:16:34Z",
-    "created_at": "2026-07-13T03:10:08Z",
-    "homepage": null,
-    "license": "MIT License",
-    "archived": false,
-    "watchers_count": 12,
     "fork": false
   },
   {
