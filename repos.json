@@ -1,5 +1,66 @@
 [
   {
+    "name": "orchard",
+    "description": "A permissionless store for Flatpaks",
+    "html_url": "https://github.com/Letdown2491/orchard",
+    "language": "Rust",
+    "languages": [
+      "Rust",
+      "Python",
+      "Shell",
+      "Dockerfile"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/letdown2491/orchard/main/assets/screenshots/catalog.png",
+    "stargazers_count": 7,
+    "forks_count": 1,
+    "open_issues_count": 15,
+    "topics": [],
+    "updated_at": "2027-01-02T09:51:41Z",
+    "pushed_at": "2026-12-14T07:50:33Z",
+    "created_at": "2026-10-10T23:12:27Z",
+    "homepage": null,
+    "license": "MIT License",
+    "archived": false,
+    "watchers_count": 7,
+    "fork": false
+  },
+  {
+    "name": "torii",
+    "description": "Torii is a private outbox aggregator relay with build in inbound and outbound Tor support.",
+    "html_url": "https://github.com/Letdown2491/torii",
+    "language": "Rust",
+    "languages": [
+      "Rust",
+      "JavaScript",
+      "CSS",
+      "HTML",
+      "Shell",
+      "Dockerfile",
+      "Python",
+      "Handlebars"
+    ],
+    "screenshot": null,
+    "stargazers_count": 3,
+    "forks_count": 0,
+    "open_issues_count": 3,
+    "topics": [
+      "nostr",
+      "nostr-relay",
+      "privacy",
+      "relay",
+      "self-",
+      "tor"
+    ],
+    "updated_at": "2027-01-02T07:58:07Z",
+    "pushed_at": "2027-01-02T07:49:32Z",
+    "created_at": "2026-07-03T23:57:53Z",
+    "homepage": "",
+    "license": "MIT License",
+    "archived": false,
+    "watchers_count": 3,
+    "fork": false
+  },
+  {
     "name": "haven-kit-startos",
     "description": "HAVEN relay for StartOS",
     "html_url": "https://github.com/Letdown2491/haven-kit-startos",
@@ -486,31 +547,6 @@
     "fork": false
   },
   {
-    "name": "orchard",
-    "description": "A permissionless store for Flatpaks",
-    "html_url": "https://github.com/Letdown2491/orchard",
-    "language": "Rust",
-    "languages": [
-      "Rust",
-      "Python",
-      "Shell",
-      "Dockerfile"
-    ],
-    "screenshot": "https://raw.githubusercontent.com/letdown2491/orchard/main/assets/screenshots/catalog.png",
-    "stargazers_count": 8,
-    "forks_count": 1,
-    "open_issues_count": 15,
-    "topics": [],
-    "updated_at": "2026-12-24T08:22:38Z",
-    "pushed_at": "2026-12-14T07:50:33Z",
-    "created_at": "2026-10-10T23:12:27Z",
-    "homepage": null,
-    "license": "MIT License",
-    "archived": false,
-    "watchers_count": 8,
-    "fork": false
-  },
-  {
     "name": "scoop-bucket",
     "description": "Scoop bucket for noscat: like netcat, but over a Nostr-native mesh",
     "html_url": "https://github.com/Letdown2491/scoop-bucket",
@@ -552,42 +588,6 @@
     "license": "MIT License",
     "archived": false,
     "watchers_count": 1,
-    "fork": false
-  },
-  {
-    "name": "torii",
-    "description": "Torii is a private outbox aggregator relay with build in inbound and outbound Tor support.",
-    "html_url": "https://github.com/Letdown2491/torii",
-    "language": "Rust",
-    "languages": [
-      "Rust",
-      "JavaScript",
-      "CSS",
-      "HTML",
-      "Shell",
-      "Dockerfile",
-      "Python",
-      "Handlebars"
-    ],
-    "screenshot": null,
-    "stargazers_count": 2,
-    "forks_count": 0,
-    "open_issues_count": 5,
-    "topics": [
-      "nostr",
-      "nostr-relay",
-      "privacy",
-      "relay",
-      "self-",
-      "tor"
-    ],
-    "updated_at": "2026-12-23T08:14:32Z",
-    "pushed_at": "2027-01-02T01:55:38Z",
-    "created_at": "2026-07-03T23:57:53Z",
-    "homepage": "",
-    "license": "MIT License",
-    "archived": false,
-    "watchers_count": 2,
     "fork": false
   },
   {
@@ -1117,7 +1117,7 @@
     "open_issues_count": 0,
     "topics": [],
     "updated_at": "2026-11-12T15:41:39Z",
-    "pushed_at": "2027-01-01T21:58:27Z",
+    "pushed_at": "2027-01-02T02:32:14Z",
     "created_at": "2025-10-25T08:45:02Z",
     "homepage": null,
     "license": "MIT License",
